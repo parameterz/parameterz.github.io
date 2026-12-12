@@ -21,6 +21,18 @@ interface Project {
 // Projects with the improved structure
 const projects: Project[] = [
     {
+    title: "BSA Idealizer",
+    description: "Calculates 'ideal' body surface area using 'ideal' body weight.",
+    category: "Miscellaneous",
+    featured: true,
+    url: "https://parameterz.github.io/bsa-idealizer/",
+    publicRepo: "https://github.com/parameterz/bsa-idealizer",
+    image: "bsa-idealizer.png",
+    tags: ["body-surface-area", "calculators", "normal-values"],
+    lastUpdated: "2026-11-15",
+    status: "active",
+    },
+    {
     title: "Aortic Root Reference Values",
     description: "Replaces the previous aoroot.parameterz.com site with a more comprehensive set of normal values for adult aortic root dimensions.",
     category: "Normal Values",
@@ -66,7 +78,7 @@ const projects: Project[] = [
     description:
       "Calculates upper limits of normal for ascending aorta area and diameter based on CMR data from the UK Biobank.",
     category: "Normal Values",
-    featured: true,
+    featured: false,
     url: "https://parameterz.github.io/aao-cmr/",
     image: "aao-cmr.png",
     tags: ["echocardiography", "aorta", "CMR", "normal-values"],
